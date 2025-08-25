@@ -1,0 +1,18 @@
+.h1{
+  color:"white"
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem; 
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+li {
+  flex: 0 0 auto;
+}
+

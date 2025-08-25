@@ -1,0 +1,36 @@
+.popular-books-container {
+  background-color: rgba(255, 255, 255, 0.05); /* קצת שקוף כדי להשתלב */
+  border-radius: 12px;
+  padding: 20px;
+  color: #fdfdfd;
+  max-width: 500px;
+  margin: 20px auto;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(4px);
+}
+
+.popular-book {
+  margin: 10px 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.popular-book.first {
+  color: #ffd700; /* זהב */
+  font-size: 1.8rem;
+}
+
+.popular-book.second {
+  color: #c0c0c0; /* כסף */
+  font-size: 1.6rem;
+}
+
+.popular-book.third {
+  color: #cd7f32; /* ברונזה */
+  font-size: 1.4rem;
+}
+
+.popular-loading {
+  text-align: center;
+  color: #ccc;
+  font-style: italic;
+}

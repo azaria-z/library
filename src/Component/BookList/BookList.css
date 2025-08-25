@@ -1,0 +1,50 @@
+.book-list-container {
+  background-color: #2d014d; /* סגול כהה */
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+  max-width: 600px;
+  margin: auto;
+}
+
+.all-books-link {
+  display: inline-block;
+  color: whitesmoke;
+  background-color: #5d0e7f;
+  padding: 10px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-bottom: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.all-books-link:hover {
+  background-color: #7e29a7;
+}
+
+.book-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.book-item {
+  margin: 15px 0;
+}
+
+.book-link {
+  text-decoration: none;
+  color: #e3dfff;
+  font-size: 1.1rem;
+  padding: 10px 15px;
+  display: inline-block;
+  border-radius: 12px;
+  background-color: #3d015d;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.book-link:hover {
+  background-color: #55067d;
+  transform: scale(1.05);
+}

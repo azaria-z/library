@@ -1,0 +1,144 @@
+.book, .specialBook {
+  width: 300px;
+  min-height: 400px;
+  max-height: 450px;
+  overflow-y: auto;  
+  /* display: flex; */
+  /* flex-direction: column; */
+  justify-content: space-between; /* מסדר את התוכן בתוך הקופסה */
+  padding: 10px;
+  scrollbar-width: thin; /* עבור Firefox */
+  scrollbar-color: #b59bff #eae3ff; /* עבור Firefox */
+
+}
+
+
+/* עיצוב של הגלילה */
+
+.book::-webkit-scrollbar, .specialBook::-webkit-scrollbar {
+  width: 8px; /* רוחב הפס */
+}
+
+.book::-webkit-scrollbar-track, .specialBook::-webkit-scrollbar-track {
+  background: #f4efff; /* צבע הרקע של המסילה */
+  border-radius: 8px;
+}
+
+.book::-webkit-scrollbar-thumb, .specialBook::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #a88beb, #6c63ff);
+  border-radius: 8px;
+}
+
+.book::-webkit-scrollbar-thumb:hover, .specialBook::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #8e75d1, #4f44c6);
+}
+
+
+
+.book{
+   background: linear-gradient(135deg, #f0eafc 0%, #d1c4e9 100%);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 16px rgba(100, 81, 240, 0.25);
+  color: #3b2f81;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: transform 0.3s ease;
+  max-width: 300px;
+  margin: 20px auto;;
+}
+.specialBook {
+    background: linear-gradient(135deg, #f0eafc 0%, #d1c4e9 100%);
+  border-radius: 20px;
+  padding: 25px 30px;
+  box-shadow:
+    0 10px 20px rgba(100, 81, 240, 0.25),
+    0 0 30px rgba(130, 108, 255, 0.4);
+  color: #3b2f81;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  max-width: 320px;
+  margin: 30px auto;
+  border: 1px solid rgba(100, 81, 240, 0.3);
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+  user-select: none;
+}
+
+
+.book:hover {
+  transform: scale(1.02);
+}
+
+
+
+.headerRow {
+  position: relative;     /* בסיס למיקום יחסי */
+  text-align: center;     /* ממרכז את הכותרת */
+  margin-bottom: 1rem;
+}
+
+
+.ratingBox {
+  position: absolute;
+  top: 0;
+  right: 0; /* או left: 0; אם את רוצה בצד שמאל */
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(rgb(134, 225, 235), #a88beb, #f6a5ec) ;
+  color: white;
+  border-radius: 6px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+
+.name{
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #3a073a;
+  margin-bottom: 1rem;
+}
+
+/* מחיר חדש */
+.newPrice {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 0.3rem 0;
+  color: black;
+}
+
+/* אחוז הנחה */
+.discount {
+  background-color: #e3d0f0;
+  color: #552e7d;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  display: inline-block;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+
+.button{
+  background-color: hsl(281, 100%, 6%);
+  color:rgb(252, 240, 255);
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  cursor:pointer;
+
+}
+
+.question{
+  background-color: rgb(252, 240, 255);
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  cursor:pointer;
+}
+
+
+
